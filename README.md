@@ -2,6 +2,9 @@
 
 > Privacy-first bulk image converter. Convert, compress, resize multiple images locally in browser. No network requests, no tracking, no uploads.
 
+**Install from Chrome Web Store:**
+<https://chromewebstore.google.com/detail/hflfoihnmcegpfoibeboppacchjjlnmm>
+
 ## Что это
 
 Chrome extension (Manifest V3) для массовой конверсии изображений: PNG ↔ JPEG ↔ WebP ↔ AVIF, resize, compress quality. Всё client-side через canvas API — ни один байт не покидает браузер.
