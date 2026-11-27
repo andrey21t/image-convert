@@ -13,6 +13,41 @@ OCR — ПЕРВЫЙ пост (единственный монетизируем
 **Куда:** https://www.reddit.com/r/chrome_extensions/ (главная цель)
 **Тип:** текстовый пост (не линк). Флейр: если есть «Show and Tell» / «Self promo» — выбрать его.
 
+### Заголовок:
+
+```
+I built a screenshot-to-text OCR extension that runs fully offline on your device
+```
+
+### Тело поста:
+
+```
+I often need to grab text from screenshots, but every OCR tool I found either uploads the image to a server or wants an account. So I built my own.
+
+**Snap Text OCR** — drop or paste a screenshot → text gets extracted → copy to clipboard.
+
+- **Recognition runs entirely on your device** — tesseract.js compiled to WASM, bundled inside the extension. No image ever leaves the browser.
+- English + Russian out of the box (I tested it on both — cyrillic chat screenshots work).
+- Minimal permissions: `activeTab` + `storage`, that's it. No host permissions.
+- Free core is fully functional and always will be: paste/drop, OCR, copy. Pro (one-time $5.99, lifetime — no subscription) adds capture-area and history.
+
+Install: https://chromewebstore.google.com/detail/mdcoghjmfegoemialiljpailmnhldnoe
+
+Manifest V3, vanilla JS. Which languages should I prioritize next — German, Spanish, French?
+```
+
+> СТАТУС: опубликован 2026-11-26, r/chrome_extensions, флейр «Sharing Resources/Tips»:
+> https://www.reddit.com/r/chrome_extensions/comments/1y5vslw/
+
+---
+
+## ПОСТ 2 — Bulk Image Converter (опционально, не раньше 29.11)
+
+**Куда:** r/chrome_extensions (или r/privacy — угол zero-permissions работает
+лучше всего). У продукта нет монетизации — цель: установки конвертера ведут
+в OCR-воронку (в следующей версии попап получит ссылку «наш другой тул»),
+отзывы на dev-аккаунт, репутация.
+
 ### Заголовок (выбрать один):
 
 1. I built a bulk image converter with zero browser permissions — nothing ever leaves your device
@@ -38,38 +73,6 @@ Free, no signup: https://chromewebstore.google.com/detail/hflfoihnmcegpfoibebopp
 Source code is public if you want to audit it: https://github.com/andrey21t/image-convert
 
 Happy to answer questions. What would you want next — GIF output? Batch resize presets?
-```
-
----
-
-## ПОСТ 2 — Bulk Image Converter (день 3-4, опционально — если OCR-пост отработал)
-
-**Куда:** тот же r/chrome_extensions (после того как первый пост отработал).
-**Тип:** текстовый пост. У продукта нет монетизации — цель: установки,
-отзывы на dev-аккаунт, репутация; в r/privacy угол zero-permissions
-работает лучше всего.
-
-### Заголовок:
-
-```
-I built a screenshot-to-text OCR extension that runs fully offline on your device
-```
-
-### Тело поста:
-
-```
-I often need to grab text from screenshots, but every OCR tool I found either uploads the image to a server or wants an account. So I built my own.
-
-**Snap Text OCR** — drop or paste a screenshot → text gets extracted → copy to clipboard.
-
-- **Recognition runs entirely on your device** — tesseract.js compiled to WASM, bundled inside the extension. No image ever leaves the browser.
-- English + Russian out of the box (I tested it on both — cyrillic chat screenshots work).
-- Minimal permissions: `activeTab` + `storage`, that's it. No host permissions.
-- Free core is fully functional and always will be: paste/drop, OCR, copy. Pro (one-time $5.99, lifetime — no subscription) adds capture-area and history.
-
-Install: https://chromewebstore.google.com/detail/mdcoghjmfegoemialiljpailmnhldnoe
-
-Manifest V3, vanilla JS. Which languages should I prioritize next — German, Spanish, French?
 ```
 
 ---
